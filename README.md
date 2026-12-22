@@ -12,7 +12,7 @@
 <div align="center">
   <a href="https://github.com/Addveo"><img src="https://avatars.githubusercontent.com/u/220429166?v=4" width="56" alt="Addveo logo"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/RyvenRP"><img src="https://github.com/RyvenRP.png?size=56" width="56" alt="RyvenRP logo"></a>
+  <a href="https://github.com/RyvenRP"><img src="https://github.com/UnitedVRP.png?size=56" width="56" alt="United V logo"></a>
   <br/>
   <sub><a href="https://github.com/Addveo">Addveo</a> · <a href="https://github.com/UnitedVRP">United V</a></sub>
 </div>
