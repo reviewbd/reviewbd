@@ -14,7 +14,7 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/RyvenRP"><img src="https://github.com/RyvenRP.png?size=56" width="56" alt="RyvenRP logo"></a>
   <br/>
-  <sub><a href="https://github.com/Addveo">Addveo</a> · <a href="https://github.com/RyvenRP">RyvenRP</a></sub>
+  <sub><a href="https://github.com/Addveo">Addveo</a> · <a href="https://github.com/UnitedVRP">United V</a></sub>
 </div>
 
 <picture>
